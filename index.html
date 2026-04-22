@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JARVIS - AI Voice Assistant</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- JARVIS Interface -->
+        <div class="jarvis-core">
+            <div class="core-ring ring-1"></div>
+            <div class="core-ring ring-2"></div>
+            <div class="core-ring ring-3"></div>
+            <div class="core-center"></div>
+        </div>
+        
+        <!-- Status Display -->
+        <div class="status-display">
+            <div id="status-text">SYSTEM STANDBY</div>
+            <div id="listening-indicator" class="hidden">
+                <i class="fas fa-microphone"></i> LISTENING...
+            </div>
+        </div>
+        
+        <!-- Voice Wave Animation -->
+        <div class="voice-wave" id="voice-wave">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+        </div>
+        
+        <!-- Command Output -->
+        <div class="output-container">
+            <div id="user-command"></div>
+            <div id="jarvis-response"></div>
+        </div>
+        
+        <!-- Control Buttons -->
+        <div class="controls">
+            <button id="mic-btn" class="control-btn">
+                <i class="fas fa-microphone"></i>
+            </button>
+            <button id="stop-btn" class="control-btn">
+                <i class="fas fa-stop"></i>
+            </button>
+            <button id="settings-btn" class="control-btn">
+                <i class="fas fa-cog"></i>
+            </button>
+        </div>
+        
+        <!-- Command History -->
+        <div class="history-panel" id="history-panel">
+            <h3>Command History</h3>
+            <ul id="command-list"></ul>
+        </div>
+    </div>
+
+    <script src="jarvis.js"></script>
+</body>
+</html>
